@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="imagens/icone.png" alt="Ícone do MasterNFe" width="110">
@@ -16,11 +15,6 @@
 
 </div>
 
----
-
-![Tela de emissão da NF-e no MasterNFe](imagens/tela-nfe.png)
-
-<p align="center"><sub>Tela com dados fictícios.</sub></p>
 
 ## O que ele faz
 
