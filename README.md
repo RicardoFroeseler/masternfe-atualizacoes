@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="imagens/icone.png" alt="Ícone do MasterNFe" width="110">
 
 # MasterNFe
 
